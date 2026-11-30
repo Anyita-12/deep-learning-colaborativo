@@ -8,6 +8,12 @@ Los resultados de la versión A (NAGFuse, protocolos v1 a v3) no cambian y sigue
 
 ## 32.1 Motivo y contexto
 
+La rúbrica de la guía del Entregable 3 define tres criterios sucesivos, que usamos con estas palabras:
+
+- **R1.** ¿Es nuevo el modelo para el problema de aplicación (propio o transferido de otra aplicación, con diferencia de mecanismo, pérdida o entrenamiento)? Si no, el tope es 3.0.
+- **R2.** ¿El mecanismo central fue implementado por el estudiante desde su formulación (no solo un `import` o una cabeza nueva)? Si no, el tope es 3.0.
+- **R3.** ¿Supera a cada modelo del Top 10 y a cada baseline fuerte, con significancia en el número de pruebas exigido? Si no, el tope es 4.0; si sí, 5.0.
+
 La versión A cumplió R1 y R2, pero no R3. En F1 macro limpio supera por más de $\delta$ a 9 de los 12 rivales, pero empata con RWCNet ($-0.0004$) y con ViT-B16 ($+0.0002$), y frente a GFN su ventaja ($+0.0125$) es menor que $\delta$ (capítulo 27).
 
 Tras conocer esos resultados, el Dr. Lihki Rubio nos indicó por correo, el 24 de noviembre de 2026, que revisáramos los criterios de la guía, nos recomendó explorar combinaciones de modelos o metodologías y dejó a nuestro criterio la estrategia de contar con planes alternativos (A, B, C). Con esa base registramos un segundo intento, la opción B, en `entregable3/experiments/protocolo_v4_opcion_B.md`.
@@ -157,7 +163,7 @@ Esta comparación mezcla hardware. A se entrenó en A100; B, en A100 las semilla
 
 ## 32.9 Declaraciones
 
-- **Hora de corte.** La cola confirmatoria empezó el 25-11-2026 a las 18:48, doce horas después de la hora de corte registrada (06:45), porque antes de esa hora no hubo una GPU A100 disponible en Colab. Leída al pie de la letra, la regla de corte no dejaba ninguna semilla. Analizamos las 20 semillas previstas, en orden y sin selección.
+- **Hora de corte.** La cola confirmatoria empezó el 25-11-2026 a las 18:48, doce horas después de la hora de corte registrada (06:45), por disponibilidad de cómputo en Colab. Leída al pie de la letra, la regla de corte no dejaba ninguna semilla. Analizamos las 20 semillas previstas, en orden y sin selección.
 - **Hardware mezclado.** Semillas 0 a 2 en A100-SXM4-80GB y 3 a 19 en Tesla T4. El código fija el determinismo, pero las operaciones de punto flotante no son idénticas entre GPU. Con RWCNet observamos una diferencia de −0.014 entre una RTX 4060 y una A100 (capítulo 21). En B, la media de las semillas 0 a 2 es 0.941 y la de las semillas 3 a 19, 0.949.
 - **F1 de prueba visible.** Como en A (capítulo 27), los registros de entrenamiento imprimen el F1 de prueba de cada semilla, y los vimos durante la ejecución. Después del tag `e3-protocolo-v4` no cambiamos ningún hiperparámetro, candidato, rival, prueba ni regla de decisión.
 - **Piloto con una semilla.** La elección entre B1 y B2 descansa en una diferencia de 0.005 con una sola semilla, del orden del error de validación.
