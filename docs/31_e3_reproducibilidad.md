@@ -55,6 +55,8 @@ GET https://nagfuse-trashnet.onrender.com/_dash-layout           200       248 m
 
 `LICENSE` (MIT), `CITATION.cff`, `entregable3/MODEL_CARD.md`, `entregable3/DATA_STATEMENT.md`, `Dockerfile` e integración continua (`.github/workflows/e3-tests.yml`).
 
+**Archivo versionado con identificador persistente.** La versión final del repositorio (release `v3.1.0`, 29 de noviembre de 2026) está archivada en Zenodo con el DOI [10.5281/zenodo.24670846](https://doi.org/10.5281/zenodo.24670846). El archivo conserva el código, los resultados versionados y las fuentes del libro tal como estaban al crear la release; los cambios posteriores (este párrafo y `CITATION.cff`) solo añaden la referencia al DOI.
+
 ## 31.3 Declaración de autoría
 
 | Integrante | Contribuciones |
@@ -73,21 +75,6 @@ Durante el Entregable 3 se usó un asistente de IA generativa (Claude, de Anthro
 - en la opción B (capítulo 32): implementar los candidatos y el cuaderno de entrenamiento en Colab, redactar `analisis_b.py`, guiar paso a paso la ejecución en Colab y en GitHub Desktop, revisar la consistencia de los resultados y redactar el borrador del capítulo 32.
 
 Las decisiones de diseño, el preregistro, la elección de la opción B, la ejecución de los experimentos y la revisión final del texto y del código son responsabilidad de los autores. Toda cifra del informe sale de código versionado y ejecutable. 
-
-**Firmas.** Cada integrante declara haber leído las secciones 31.3 y 31.4 y se hace responsable de su contenido.
-
-```{raw} html
-<div style="display:flex; gap:3rem; flex-wrap:wrap; margin:1.5rem 0;">
-  <div>
-    <div style="font-family:'Brush Script MT','Segoe Script','Lucida Handwriting','Snell Roundhand',cursive; font-size:2rem; border-bottom:1px solid currentColor; padding:0 1rem 0.2rem 0;">Anyely Sanjuan Benavides</div>
-    <div style="font-size:0.85rem; opacity:0.8;">Anyely Sanjuan Benavides · 29 de noviembre de 2026</div>
-  </div>
-  <div>
-    <div style="font-family:'Brush Script MT','Segoe Script','Lucida Handwriting','Snell Roundhand',cursive; font-size:2rem; border-bottom:1px solid currentColor; padding:0 1rem 0.2rem 0;">Juan David Díaz Fernández</div>
-    <div style="font-size:0.85rem; opacity:0.8;">Juan David Díaz Fernández · 29 de noviembre de 2026</div>
-  </div>
-</div>
-```
 
 ## 31.5 Referencias del Entregable 3
 

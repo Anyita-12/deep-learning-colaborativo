@@ -8,10 +8,10 @@ authors:
   - family-names: Díaz Fernández
     given-names: Juan David
     affiliation: Universidad del Norte
-version: "3.0.0"
-date-released: 2026-11-23
+version: "3.1.0"
+date-released: 2026-11-29
 license: MIT
 repository-code: "https://github.com/Anyita-12/deep-learning-colaborativo"
 url: "https://anyita-12.github.io/deep-learning-colaborativo/"
-# doi: 10.5281/zenodo.XXXXXXX   <- completar al publicar el release en Zenodo
+doi: 10.5281/zenodo.24670846
 keywords: [deep learning, waste classification, TrashNet, robustness, vision transformer, mixture of experts]
