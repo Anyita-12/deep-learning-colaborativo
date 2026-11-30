@@ -18,7 +18,7 @@ Los capítulos 20 a 32 forman el Entregable 3. Los capítulos 20 a 31 siguen uno
 | 11. Reproducibilidad | 31 | Entorno, artefactos, autoría y uso de herramientas |
 | — | 32 | Opción B: segundo intento con otras ramas (protocolo v4) |
 
-**Dashboard desplegado:** https://nagfuse-trashnet.onrender.com
+**Dashboard desplegado:** https://nagfuse-trashnet-le11.onrender.com
 
 ## 20.1 Objetivo
 
