@@ -74,6 +74,21 @@ Durante el Entregable 3 se usó un asistente de IA generativa (Claude, de Anthro
 
 Las decisiones de diseño, el preregistro, la elección de la opción B, la ejecución de los experimentos y la revisión final del texto y del código son responsabilidad de los autores. Toda cifra del informe sale de código versionado y ejecutable. 
 
+**Firmas.** Cada integrante declara haber leído las secciones 31.3 y 31.4 y se hace responsable de su contenido.
+
+```{raw} html
+<div style="display:flex; gap:3rem; flex-wrap:wrap; margin:1.5rem 0;">
+  <div>
+    <div style="font-family:'Brush Script MT','Segoe Script','Lucida Handwriting','Snell Roundhand',cursive; font-size:2rem; border-bottom:1px solid currentColor; padding:0 1rem 0.2rem 0;">Anyely Sanjuan Benavides</div>
+    <div style="font-size:0.85rem; opacity:0.8;">Anyely Sanjuan Benavides · 29 de noviembre de 2026</div>
+  </div>
+  <div>
+    <div style="font-family:'Brush Script MT','Segoe Script','Lucida Handwriting','Snell Roundhand',cursive; font-size:2rem; border-bottom:1px solid currentColor; padding:0 1rem 0.2rem 0;">Juan David Díaz Fernández</div>
+    <div style="font-size:0.85rem; opacity:0.8;">Juan David Díaz Fernández · 29 de noviembre de 2026</div>
+  </div>
+</div>
+```
+
 ## 31.5 Referencias del Entregable 3
 
 - Angelopoulos, A. N., y Bates, S. (2023). Conformal prediction: A gentle introduction. *Foundations and Trends in Machine Learning, 16*(4), 494–591.
